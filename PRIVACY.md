@@ -25,7 +25,8 @@ Kadr's use of information received from Google APIs follows the
 
 ## Stopping and deleting
 
-- Delete a picture from your Google Drive, or change who can see it there, and its link stops working.
+- To stop a link, delete the picture from your Google Drive and then from Drive's trash. While it is only in the trash, people with
+  the link can still open it. You can also change who can see it in Drive, which stops the link at once.
 - Choose Disconnect in Kadr (Settings, then Links), or remove Kadr in your
   [Google Account](https://myaccount.google.com/connections). Pictures already in your Drive stay there until you delete them.
 
